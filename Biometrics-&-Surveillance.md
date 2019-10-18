@@ -6,8 +6,8 @@
 # Goals
 
 * Research 
-* * on what we have in the city
-* * keep up to date on what people are doing around the country
+  * on what we have in the city
+  * keep up to date on what people are doing around the country
 
 # General Information
 
